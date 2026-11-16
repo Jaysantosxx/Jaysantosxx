@@ -11,7 +11,7 @@ Me chamo **Jayana Keyla dos Santos**, tenho 22 anos e sou natural de Pernambuco.
 - 🎓 Estudante de Engenharia de Software na **Jala University**
 - 💻 Foco em desenvolvimento **FullStack**, arquitetura de software e boas práticas de UI/UX
 - 📊 Interesse em **Gestão de Projetos**, metodologias ágeis e análise de dados
-- 🌎 Inglês avançado (formação suplementar pelo CBV)
+- 🌎 Inglês avançado (formação suplementar pela Faculdade Senac)
 
 ---
 
