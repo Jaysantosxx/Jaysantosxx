@@ -1,4 +1,4 @@
-# Olá! Eu sou a Jayana Santos 
+# Bem vindo! Eu sou a Jayana Santos 
 
 **`Desenvolvedora FullStack` | `Engenharia de Software` | `Gestão de Projetos`**
 
