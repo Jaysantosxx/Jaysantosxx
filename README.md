@@ -47,6 +47,6 @@ Me chamo **Jayana Keyla dos Santos**, tenho 22 anos e sou natural de Pernambuco.
 ### 📫 Onde me encontrar
 
 <p>
-  <a href="https://www.linkedin.com/in/([https://www.linkedin.com/in/jayana-santos-04263a283/](https://www.linkedin.com/in/jayana-santos-04263a283/))" target="_blank">
+  <a href="https://www.linkedin.com/in/(https://www.linkedin.com/in/jayana-santos-04263a283/)" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
