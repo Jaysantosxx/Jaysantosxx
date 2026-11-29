@@ -43,10 +43,3 @@ Me chamo **Jayana Keyla dos Santos**, tenho 22 anos e sou natural de Pernambuco.
   <img alt="Git" title="Git" width="38px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
   <img alt="GitHub" title="GitHub" width="38px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
 </p>
-
-### 📫 Onde me encontrar
-
-<p>
-  <a href="https://www.linkedin.com/in/(https://www.linkedin.com/in/jayana-santos-04263a283/)" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
