@@ -1,4 +1,4 @@
-<h1 align="center">Jayana Santos</h1>
+<h1 align="center">Jayana Keyla dos Santos</h1>
 
 <p align="center">
   <strong>Engenharia de Software · Desenvolvimento Full-Stack · Gestão de Projetos</strong>
@@ -8,10 +8,10 @@
   <a href="https://github.com/Jaysantosxx">
     <img src="https://img.shields.io/badge/GitHub-Jaysantosxx-181717?style=flat-square&logo=github" alt="GitHub">
   </a>
-  <a href="[LINK_DO_LINKEDIN]">
+  <a href="https://www.linkedin.com/in/jayana-santos-04263a283">
     <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn">
   </a>
-  <a href="mailto:[SEU_EMAIL]">
+  <a href="mailto:mailto:doomdsykes@gmail.com?subject=doomdsykes@gmail.com&body=doomdsykes@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contato-6B7280?style=flat-square&logo=gmail&logoColor=white" alt="E-mail">
   </a>
 </p>
@@ -31,20 +31,6 @@ Português · Inglês avançado
 **Localização**  
 Pernambuco, Brasil
 
----
-
-## Projetos selecionados
-
-| Projeto | O que demonstra | Tecnologias |
-|---|---|---|
-| [Sort Algorithm Visualizer](https://github.com/Jaysantosxx/JavaSimpleAppVersion) | Visualização passo a passo de algoritmos de ordenação. Utiliza Arquitetura Hexagonal e os padrões Strategy e Observer. | Java · Maven · JUnit |
-| SciDoc Explorer · [adicionar repositório](LINK_DO_REPOSITORIO) | Pipeline para transformar PDFs científicos em uma base pesquisável, com busca vetorial e análise de temas. | Python · ChromaDB · Scikit-Learn · UMAP · Streamlit |
-| MiniLang Forge · [adicionar repositório](LINK_DO_REPOSITORIO) | Compilador didático com lexer, parser, AST e geração de código para Assembly x86 e Hack. | Python · Assembly x86 · Hack |
-| Chat Server · [adicionar repositório](LINK_DO_REPOSITORIO) | Aplicação de chat cliente-servidor com comunicação segura, persistência relacional e interface web. | Java · PostgreSQL · Hibernate · Node.js · React · Docker |
-| Monitoramento IoT · [adicionar repositório](LINK_DO_REPOSITORIO) | Coleta de temperatura e umidade com mensageria, armazenamento temporal e alertas por e-mail. | ESP32 · C++ · MQTT · Node.js · InfluxDB |
-
----
-
 ## Ferramentas e tecnologias
 
 <p>
@@ -60,6 +46,18 @@ Pernambuco, Brasil
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
 </p>
+
+---
+
+## Projetos selecionados
+
+| Projeto | O que demonstra | Tecnologias |
+|---|---|---|
+| [Sort Algorithm Visualizer](https://github.com/Jaysantosxx/JavaSimpleAppVersion) | Visualização passo a passo de algoritmos de ordenação. Utiliza Arquitetura Hexagonal e os padrões Strategy e Observer. | Java · Maven · JUnit |
+| SciDoc Explorer · [adicionar repositório](LINK_DO_REPOSITORIO) | Pipeline para transformar PDFs científicos em uma base pesquisável, com busca vetorial e análise de temas. | Python · ChromaDB · Scikit-Learn · UMAP · Streamlit |
+| MiniLang Forge · [adicionar repositório](LINK_DO_REPOSITORIO) | Compilador didático com lexer, parser, AST e geração de código para Assembly x86 e Hack. | Python · Assembly x86 · Hack |
+| Chat Server · [adicionar repositório](LINK_DO_REPOSITORIO) | Aplicação de chat cliente-servidor com comunicação segura, persistência relacional e interface web. | Java · PostgreSQL · Hibernate · Node.js · React · Docker |
+| Monitoramento IoT · [adicionar repositório](LINK_DO_REPOSITORIO) | Coleta de temperatura e umidade com mensageria, armazenamento temporal e alertas por e-mail. | ESP32 · C++ · MQTT · Node.js · InfluxDB |
 
 ---
 
