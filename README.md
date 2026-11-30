@@ -53,10 +53,10 @@ Pernambuco, Brasil
 | Projeto | O que demonstra | Tecnologias |
 |---|---|---|
 | [Sort Algorithm Visualizer](https://github.com/Jaysantosxx/JavaSimpleAppVersion) | Visualização passo a passo de algoritmos de ordenação. Utiliza Arquitetura Hexagonal e os padrões Strategy e Observer. | Java · Maven · JUnit |
-| SciDoc Explorer · [adicionar repositório](LINK_DO_REPOSITORIO) | Pipeline para transformar PDFs científicos em uma base pesquisável, com busca vetorial e análise de temas. | Python · ChromaDB · Scikit-Learn · UMAP · Streamlit |
-| MiniLang Forge · (https://github.com/Jaysantosxx/ProgammingLanguages) | Compilador didático com lexer, parser, AST e geração de código para Assembly x86 e Hack. | Python · Assembly x86 · Hack |
-| Chat Server · [adicionar repositório](LINK_DO_REPOSITORIO) | Aplicação de chat cliente-servidor com comunicação segura, persistência relacional e interface web. | Java · PostgreSQL · Hibernate · Node.js · React · Docker |
-| Monitoramento IoT · [adicionar repositório](LINK_DO_REPOSITORIO) | Coleta de temperatura e umidade com mensageria, armazenamento temporal e alertas por e-mail. | ESP32 · C++ · MQTT · Node.js · InfluxDB |
+| [SciDoc Explorer](https://github.com/Jaysantosxx/DataScienceAutomation) | Pipeline para transformar PDFs científicos em uma base pesquisável, com busca vetorial e análise de temas. | Python · ChromaDB · Scikit-Learn · UMAP · Streamlit |
+| [MiniLang Forge](https://github.com/Jaysantosxx/ProgammingLanguages) | Compilador didático com lexer, parser, AST e geração de código para Assembly x86 e Hack. | Python · Assembly x86 · Hack |
+| [Chat Server](https://github.com/Jaysantosxx/ComputerNetwork) | Aplicação de chat cliente-servidor com comunicação segura, persistência relacional e interface web. | Java · PostgreSQL · Hibernate · Node.js · React · Docker |
+| [Monitoramento IoT](https://github.com/Jaysantosxx/InternetOfThingsHardware) | Coleta de temperatura e umidade com mensageria, armazenamento temporal e alertas por e-mail. | ESP32 · C++ · MQTT · Node.js · InfluxDB |
 
 ---
 
