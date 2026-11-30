@@ -67,11 +67,12 @@ Pernambuco, Brasil
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jaysantosxx&layout=compact&hide_border=true&theme=transparent" alt="Linguagens mais usadas">
 </p>
 
----
+###  Vamos conversar?
 
-<p align="center">
-  <strong>Interessado(a) em conversar sobre uma oportunidade de estágio?</strong><br>
-  <a href="[LINK_DO_LINKEDIN]">Entre em contato pelo LinkedIn</a>
-  ·
-  <a href="mailto:[SEU_EMAIL]">Envie um e-mail</a>
+Estou aberta a oportunidades de **estágio** e novos desafios na área de tecnologia! Clique abaixo para me enviar um e-mail diretamente:
+
+<p>
+  <a href="mailto:doomdsykes@gmail.com?subject=Est%C3%A1gio&body=Ol%C3%A1,+gostaria.." target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-doomdsykes%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar E-mail" />
+  </a>
 </p>
