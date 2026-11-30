@@ -11,7 +11,7 @@
   <a href="https://www.linkedin.com/in/jayana-santos-04263a283">
     <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn">
   </a>
-  <a href="mailto:doomdsykes@gmail.com?subject=doomdsykes@gmail.com&body=doomdsykes@gmail.com">
+  <a href="mailto:doomdsykes@gmail.com?subject=Est%C3%A1gio&body=Ol%C3%A1,+gostaria..">
     <img src="https://img.shields.io/badge/Email-Contato-6B7280?style=flat-square&logo=gmail&logoColor=white" alt="E-mail">
   </a>
 </p>
