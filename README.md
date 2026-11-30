@@ -11,7 +11,7 @@
   <a href="https://www.linkedin.com/in/jayana-santos-04263a283">
     <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn">
   </a>
-  <a href="mailto:mailto:doomdsykes@gmail.com?subject=doomdsykes@gmail.com&body=doomdsykes@gmail.com">
+  <a href="mailto:doomdsykes@gmail.com?subject=doomdsykes@gmail.com&body=doomdsykes@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contato-6B7280?style=flat-square&logo=gmail&logoColor=white" alt="E-mail">
   </a>
 </p>
@@ -39,7 +39,6 @@ Pernambuco, Brasil
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C Sharp">
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular">
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
