@@ -72,7 +72,7 @@ Pernambuco, Brasil
 Estou aberta a oportunidades de **estágio** e novos desafios na área de tecnologia! Clique abaixo para me enviar um e-mail diretamente:
 
 <p>
-  <a href="mailto:doomdsykes@gmail.com?subject=Est%C3%A1gio&body=Ol%C3%A1,+gostaria.." target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-doomdsykes%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar E-mail" />
+  <a href="mailto:jayanasantos006@gmail.com?subject=Est%C3%A1gio&body=Ol%C3%A1,+gostaria.." target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-jayanasantos006%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar E-mail" />
   </a>
 </p>
