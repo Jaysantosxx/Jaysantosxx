@@ -1,60 +1,80 @@
-# Bem vindo! Eu sou a Jayana Santos 👋
+<h1 align="center">Jayana Santos</h1>
 
-**`Desenvolvedora FullStack` | `Engenharia de Software` | `Gestão de Projetos`**
+<p align="center">
+  <strong>Engenharia de Software · Desenvolvimento Full-Stack · Gestão de Projetos</strong>
+</p>
 
-Me chamo **Jayana Keyla dos Santos**, tenho 22 anos e sou natural de Pernambuco. Concluí o ensino médio no CBV com formação suplementar em inglês e atualmente curso **Engenharia de Software** na **Jala University**. Sou apaixonada por tecnologia, desenvolvimento web e gestão de projetos, sempre buscando unir código bem estruturado à entrega de valor real em conjunto à equipe.
+<p align="center">
+  <a href="https://github.com/Jaysantosxx">
+    <img src="https://img.shields.io/badge/GitHub-Jaysantosxx-181717?style=flat-square&logo=github" alt="GitHub">
+  </a>
+  <a href="[LINK_DO_LINKEDIN]">
+    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn">
+  </a>
+  <a href="mailto:[SEU_EMAIL]">
+    <img src="https://img.shields.io/badge/Email-Contato-6B7280?style=flat-square&logo=gmail&logoColor=white" alt="E-mail">
+  </a>
+</p>
 
 ---
 
-### 👩‍💻 Sobre mim
+## Perfil
 
-🎓 Estudante de Engenharia de Software na **Jala University**
+Sou estudante de Engenharia de Software na Jala University, com interesse em desenvolvimento Full-Stack, arquitetura de software e gestão de projetos. Gosto de entender o problema antes de escolher a solução ,e de construir software organizado, testável e útil para quem vai utilizá-lo. Atualmente, busco uma oportunidade de estágio para contribuir com uma equipe de tecnologia e ampliar minha experiência prática.
 
-💻 Foco em desenvolvimento **FullStack**, arquitetura de software e boas práticas de UI/UX
+**Formação**  
+Engenharia de Software · Jala University
 
-📊 Interesse em **Gestão de Projetos**, metodologias ágeis e análise de dados
+**Idiomas**  
+Português · Inglês avançado
 
-🌎 Inglês avançado (formação suplementar pela Faculdade Senac)
-
----
-
-### 🚀 Projetos em Destaque
-
-| Projeto | Área / Domínio | Descrição | Tecnologias Principais |
-| :--- | :--- | :--- | :--- |
-| **[SAV — Sort Algorithm Visualizer](https://github.com/Jaysantosxx/JavaSimpleAppVersion)** | Arquitetura de Software & Algoritmos | Visualizador em console passo a passo de algoritmos de ordenação (Bubble, Selection, Quick Sort) construído com Arquitetura Hexagonal, Strategy e Observer. | `Java 17+`, `Maven`, `JUnit` |
-| **[SciDoc Explorer](https://github.com/Jaysantosxx)** | Ciência de Dados, NLP & IA | Pipeline end-to-end que transforma PDFs científicos em uma base pesquisável via busca vetorial, clusterização temática e detecção de anomalias. | `Python`, `ChromaDB`, `Scikit-Learn`, `UMAP`, `Streamlit` |
-| **[MiniLang Forge](https://github.com/Jaysantosxx)** | Compiladores & Sistemas de Baixo Nível | Compilador didático de ponta a ponta (Lexer, Parser Recursivo e AST) que traduz uma linguagem imperativa própria para Assembly x86 (NASM) e Hack (Nand2Tetris). | `Python 3`, `Assembly x86`, `Hack / Nand2Tetris` |
-| **[Chat Server](https://github.com/Jaysantosxx)** | Redes, Segurança & FullStack | Servidor de chat multi-cliente com criptografia TLSv1.3, persistência relacional, ponte WebSocket intermediária e interface web. | `Java 17`, `PostgreSQL`, `Hibernate`, `Node.js`, `React`, `Docker` |
-| **[Sistema de Monitoramento IoT](https://github.com/Jaysantosxx)** | Internet das Coisas (IoT) & Backend | Coleta de telemetria ambiental (temperatura e umidade) via microcontrolador com mensageria pub/sub, armazenamento temporal e alertas automáticos por e-mail. | `ESP32`, `C++`, `MQTT`, `Node.js`, `InfluxDB`, `Wokwi` |
+**Localização**  
+Pernambuco, Brasil
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+## Projetos selecionados
 
-**Linguagens**
+| Projeto | O que demonstra | Tecnologias |
+|---|---|---|
+| [Sort Algorithm Visualizer](https://github.com/Jaysantosxx/JavaSimpleAppVersion) | Visualização passo a passo de algoritmos de ordenação. Utiliza Arquitetura Hexagonal e os padrões Strategy e Observer. | Java · Maven · JUnit |
+| SciDoc Explorer · [adicionar repositório](LINK_DO_REPOSITORIO) | Pipeline para transformar PDFs científicos em uma base pesquisável, com busca vetorial e análise de temas. | Python · ChromaDB · Scikit-Learn · UMAP · Streamlit |
+| MiniLang Forge · [adicionar repositório](LINK_DO_REPOSITORIO) | Compilador didático com lexer, parser, AST e geração de código para Assembly x86 e Hack. | Python · Assembly x86 · Hack |
+| Chat Server · [adicionar repositório](LINK_DO_REPOSITORIO) | Aplicação de chat cliente-servidor com comunicação segura, persistência relacional e interface web. | Java · PostgreSQL · Hibernate · Node.js · React · Docker |
+| Monitoramento IoT · [adicionar repositório](LINK_DO_REPOSITORIO) | Coleta de temperatura e umidade com mensageria, armazenamento temporal e alertas por e-mail. | ESP32 · C++ · MQTT · Node.js · InfluxDB |
+
+---
+
+## Ferramentas e tecnologias
+
 <p>
-  <img alt="TypeScript" title="TypeScript" width="38px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
-  <img alt="Python" title="Python" width="38px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-  <img alt="Java" title="Java" width="38px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
-  <img alt="C#" title="C#" width="38px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C Sharp">
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
 </p>
 
-**Front-end**
-<p>
-  <img alt="React" title="React" width="38px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
-  <img alt="Angular" title="Angular" width="38px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angularjs/angularjs-original.svg" />
+---
+
+## Atividade no GitHub
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Jaysantosxx&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Estatísticas do GitHub">
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jaysantosxx&layout=compact&hide_border=true&theme=transparent" alt="Linguagens mais usadas">
 </p>
 
-**Back-end**
-<p>
-  <img alt="Spring Boot" title="Spring Boot" width="38px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" />
-  <img alt="Node.js" title="Node.js" width="38px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" />
-  <img alt="NestJS" title="NestJS" width="38px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg" />
-</p>
+---
 
-**Ferramentas & Versionamento**
-<p>
-  <img alt="Git" title="Git" width="38px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
-  <img alt="GitHub" title="GitHub" width="38px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
+<p align="center">
+  <strong>Interessado(a) em conversar sobre uma oportunidade de estágio?</strong><br>
+  <a href="[LINK_DO_LINKEDIN]">Entre em contato pelo LinkedIn</a>
+  ·
+  <a href="mailto:[SEU_EMAIL]">Envie um e-mail</a>
 </p>
